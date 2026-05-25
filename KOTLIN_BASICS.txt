@@ -1,0 +1,22 @@
+
+
+fun main() {
+    fibanocci()
+}
+fun fibanocci() {
+    var first = 0
+    var second = 1
+    var next = 0
+    var list = mutableListOf<Long>()
+    print("ENTER A NUMBER : ")
+    var num: Int = readln().toInt()
+    var i = 0
+    while(i < num) {
+        next = first+second
+        list.add(first.toLong())
+        first = second
+        second = next
+        i++
+    }
+    print("FIBANOCCI SERIES : $list")
+}

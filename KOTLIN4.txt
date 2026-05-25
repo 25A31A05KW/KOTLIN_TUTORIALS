@@ -1,0 +1,33 @@
+fun main() {
+    println("...TO DO LIST...")
+    var list = mutableListOf<String>()
+    var bool: Boolean = true
+    var option = 0
+    var i = 1
+    do {
+        println("ENTER PREFERNCED DO's ")
+        print("$i.")
+        var item = readLine()
+        if(item.isNullOrEmpty())
+            println("NO ITEM")
+        else
+            list.add(item)
+        i++
+        println("DO YOU WANT TO ADD ? ")
+        println("PRESS 1 TO PROCEED OR 0 TO STOP")
+        option = readln().toInt()
+        if(option == 0)
+            bool = false
+        else
+            bool = true
+    }
+        while(bool)
+        println("LIST OF DO's : ")
+        var j = 1
+        for(i in list) {
+            print("$j.")
+            println(i)
+            j++
+        }
+
+}

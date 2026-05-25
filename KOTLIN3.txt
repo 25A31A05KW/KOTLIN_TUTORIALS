@@ -1,0 +1,66 @@
+fun main() {
+    ListOf_int()
+    ListOf_float()
+    ListOf_char()
+    ListOf_string()
+}
+fun ListOf_int() {
+    var int_list = mutableListOf<Int>()
+    print("ENTER SIZE : ")
+    var size = readln().toInt()
+    for(i in 0 until size) {
+        var int_value = readLine()?.toInt()
+        if(int_value!=null) {
+            int_list.add(int_value)
+        }
+    }
+    println(int_list)
+    int_list.remove(3)
+    int_list.removeAt(1)
+    println(int_list)
+}
+fun ListOf_float() {
+    var float_list = mutableListOf<Float>()
+    print("ENTER SIZE : ")
+    var size = readln().toInt()
+    for(i in 0 until size) {
+        var float_value = readLine()?.toFloat()
+        if(float_value!=null) {
+            float_list.add(float_value)
+        }
+    }
+    println(float_list)
+    float_list.remove(1.234f)
+    float_list.removeAt(0)
+    println(float_list)
+}
+fun ListOf_char() {
+    var char_list = mutableListOf<Char>()
+    print("ENTER SIZE : ")
+    var size = readln().toInt()
+    for( i in 0 until size) {
+        var char_value = readLine()?.single()
+        if(char_value!=null) {
+            char_list.add(char_value)
+        }
+    }
+    println(char_list)
+    char_list.remove('a')
+    char_list.removeAt(2)
+    println(char_list)
+}
+fun ListOf_string() {
+    var string_list = mutableListOf<String>()
+    print("ENTER SIZE : ")
+    var size = readln().toInt()
+    for(i in 0 until size) {
+        var string_value = readLine()?.toString()
+        if(string_value!=null) {
+            string_list.add(string_value)
+        }
+    }
+    println(string_list)
+    string_list.remove("CEO")
+    string_list.removeAt(2)
+    println(string_list)
+}

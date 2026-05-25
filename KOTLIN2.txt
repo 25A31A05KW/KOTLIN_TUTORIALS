@@ -1,0 +1,90 @@
+fun main() {
+   int_array()
+    float_array()
+    char_array()
+    string_array()
+}
+fun int_array() {
+    var Int_arr = arrayOf<Int>(1,2,3,4,5)
+    var int_arr = arrayOf(9,8,7,6,5)
+    println("ELEMENTS IN BOTH ARRAYS ARE ...")
+    for(i in Int_arr) {
+        println(i)
+    }
+    for(i in int_arr) {
+        println(i)
+    }
+    println("THROUGH RUN TIME")
+    print("ENTER SIZE : ")
+    var size: Int = readln().toInt()
+    var array = IntArray(size)
+    for(i in 0 until size) {
+        array[i] =  readln().toInt()
+    }
+    for( i in array) {
+        println(i)
+    }
+}
+fun float_array() {
+    var arr1 = arrayOf(1.2f,2f,345.67f,23.7896f,89.076f)
+    var arr2 = arrayOf<Float>(34.56f,87.56f,29.335f,73.1774f,97.87f)
+    println("ELEMENTS IN BOTH ARRAYS ARE...")
+    for(i in arr1) {
+        println(i)
+    }
+    for(i in arr2) {
+        println(i)
+    }
+    println("THROUGH RUN TIME")
+    print("ENTER SIZE : ")
+    var size: Float = readln().toFloat()
+    var Array = FloatArray(size.toInt())
+    for(i in 0 until size.toInt()) {
+        Array[i] = readln().toFloat()
+    }
+    for(i in Array) {
+        println(i)
+    }
+}
+fun char_array() {
+    var arr1 = arrayOf('a','b','c','d','e')
+    var arr2 = arrayOf<Char>('Z','X','U','V','W','R')
+    println("ELEMENTS IN BOTH ARRAYS ARE...")
+    for(i in arr1) {
+        println(i)
+    }
+    for(i in arr2) {
+        println(i)
+    }
+    println("THROUGH RUN TIME")
+    print("ENTER SIZE : ")
+    var Size: Int = readln().toInt()
+    var Arr = CharArray(Size)
+    for(i in 0 until Size) {
+        Arr[i] = readln().single()
+    }
+    for( i in Arr) {
+        println(i)
+    }
+}
+fun string_array() {
+    var arr1 = arrayOf("THE","CEO","HARSHA")
+    var arr2 = arrayOf<String>("HARSHA","VARDHAN","PANDRANGI")
+    println("ELEMENTS IN BOTH ARRAYS ARE...")
+    for( i in arr1) {
+        println(i)
+    }
+    for( i in arr2) {
+        println(i)
+    }
+    println("THROUGH RUN TIME")
+    print("ENTER SIZE : ")
+    var size: Int = readln().toInt()
+    var array = arrayOfNulls<String>(size)
+    for(i in 0 until size) {
+        array[i] = readLine()?.toString()
+    }
+    for( i in array) {
+        println(i)
+    }
+}

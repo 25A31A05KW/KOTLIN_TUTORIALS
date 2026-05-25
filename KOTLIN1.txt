@@ -1,0 +1,36 @@
+fun main() {
+    var count: Int = 0
+    var i: Int = 1
+    print("ENTER A NUMBER : ")
+    var num: Int = readln().toInt()
+    while(num!=0 && i<=num) {
+        if(num%i==0) {
+            count++
+            i++
+        }
+        else
+        i++
+    }
+    if(num==0 || num==1)
+        println("$num IS NEITHER A PRIME NOR A COMPOSITE")
+    else if(count==2)
+        println("PRIME NUMBER")
+    else
+        println("COMPOSITE NUMBER")
+    LCM()
+}
+fun LCM() {
+    println("ENTER TWO NUMBERS : ")
+    var a: Int = readln().toInt()
+    var b: Int = readln().toInt()
+    var remainder: Int = 0
+    var product: Int = a*b
+    while(b!=0){
+        remainder = a%b
+        a = b
+        b = remainder
+    }
+    println("GCD IS $a")
+    var LCM: Int = product/a
+    println("LCM OF A AND B IS $LCM")
+}
