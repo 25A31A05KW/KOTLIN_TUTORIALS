@@ -1,0 +1,20 @@
+fun square(a: Int): Int {
+    return a*a
+}
+fun main() {
+    print("ENTER VALUE : ")
+    var value = readLine()?.toInt()
+    if(value!=null){
+        var result = square(value)
+        println(result)
+    }
+    else
+    println("NO VALUE ")
+    println("USING EXTENSION FUNCTIONS")
+    print("ENTER ANOTHER VALUE : ")
+    var v = readln().toInt()
+    println(v.isSquare())
+}
+fun Int.isSquare(): Int {
+    return this*this
+}

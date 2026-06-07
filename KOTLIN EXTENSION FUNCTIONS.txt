@@ -1,0 +1,36 @@
+fun main() {
+    print("ENTER A STRING : ")
+    var string = readLine()?.toString()
+    if(string!=null) {
+        println(string?.Reversed())
+        println(string?.lc())
+        println(string?.uc())
+        println(string?.count())
+    }
+  var list = mutableListOf<Int>()
+    print("ENTER SIZE OF LIST : ")
+    var n = readln().toInt()
+    for(i in 0 until n){
+        var input = readln().toInt()
+        list.add(input)
+    }
+    println(list.Product())
+}
+fun String.Reversed(): String {
+    return this.reversed()
+}
+fun String.lc(): String {
+    return this.lowercase()
+}
+fun String.uc(): String {
+    return this.uppercase()
+}
+fun String.count(): Int{
+    return this.length
+}
+fun List<Int>.Product(): Int {
+    var product = 1
+    for( i in this)
+        product = product*i
+    return product
+}

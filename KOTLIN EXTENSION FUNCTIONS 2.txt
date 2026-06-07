@@ -1,0 +1,40 @@
+fun main() {
+    print("ENTER A STRING : ")
+    var string = readLine()?.toString()
+    println(string?.isPalindrome())
+    var list = mutableListOf<Int>()
+    print("ENTER SIZE OF LIST : ")
+    var n = readln().toInt()
+    for( i in 0..n-1)
+    {
+        print("ENTER VALUE : ")
+        var value = readln().toInt()
+        list.add(value)
+    }
+    print("SUM IS : ${list.sum()}")
+    println("\n")
+    print("MAX IS : ${list.max()}")
+
+}
+fun String.isPalindrome(): Boolean {
+    if(this == this.reversed())
+        return true
+    return false
+}
+fun List<Int>.sum(): Int {
+    var sum = 0
+    for( i in this)
+    {
+        sum = sum + i
+    }
+    return sum
+}
+fun List<Int>.max() : Int {
+    var lar = this[0]
+    for(i in this)
+    {
+        if(i > lar)
+            lar = i
+    }
+    return lar
+}

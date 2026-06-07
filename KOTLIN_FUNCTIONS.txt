@@ -1,0 +1,32 @@
+fun operations_on_int(a: Int, b: Int): Unit {
+    println("ADDITION IS ${a+b}")
+    println("SUBTRACTION IS ${a-b}")
+    println("MULTIPLICATION IS ${a*b}")
+    println("DIVISION IS ${a/b}")
+}
+fun operations_on_float(c: Float, d: Float){
+    println("ADDITION IS ${c+d}")
+    println("SUBTRACTION IS ${c-d}")
+    println("MULTIPLICATION IS ${c*d}")
+    println("DIVISION IS ${c/d}")
+}
+fun operations_on_char(e: Char, f: Char) {
+    println("COMBINED CHARACTERS : ${e}+${f}")
+}
+fun ASCII_char_to_int(g: Char){
+    println("INT VALUE OF CHARACTER IS : ${g.toInt()+32}")
+}
+fun operations_on_strings(h: String) {
+    println("SIZE OF STRING : ${h.length}")
+    println("UPPER-CASE : ${h.uppercase()}")
+    println("LOWER-CASE : ${h.lowercase()}")
+    println("REVERSED STRING : ${h.reversed()}")
+}
+fun main() {
+    operations_on_int(34,17)
+    operations_on_float(1.22f,45.67f)
+    operations_on_char('x','y')
+    ASCII_char_to_int('t')
+    operations_on_strings("HARSHA VARDHAN PANDRANGI")
+    
+}

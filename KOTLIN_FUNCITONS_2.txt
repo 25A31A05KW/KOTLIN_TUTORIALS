@@ -1,0 +1,31 @@
+// functions
+// functions without parameter and return value
+fun say() {
+    println("HELLO")
+}
+fun main() {
+    say()
+    sum(2,3)
+    val x = square(5)
+    println("SQUARE = $x")
+    val y = addition_operations_on_int(23,67)
+    println("ADDITION OPERATION ON INT = $y")
+    wish() // default parameter
+    print("ENTER A NAME : ")
+    val name: String = readln()
+    wish(name) // applied parameter
+}
+// function with parameter and without return value
+fun sum(a:Int, b:Int): Unit {
+    println("SUM IS : ${a+b}")
+}
+// single lined function with return value
+fun square(a:Int): Int =  a*a
+// function with parameter and return value
+fun addition_operations_on_int(a:Int, b:Int): Int {
+    return a+b
+}
+// function with default parameter
+fun wish(name:String = "CEO"): Unit {
+    println(name)
+}
