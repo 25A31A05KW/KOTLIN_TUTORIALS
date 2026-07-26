@@ -1,0 +1,77 @@
+import kotlin.reflect.typeOf
+
+fun main() {
+ println("int, char, float, double")
+    var a: Int = 12
+    var b: Float = 23.45f
+    var c: Char = 'a'
+    var d: String = "CEO"
+    println(a)
+    println("THE VALUE OF THE INTEGER THAT WE HAVE ASSIGNED ABOVE IS ${a}")
+    println(a.times(b))
+    println(a.rem(b))
+    println(b.compareTo(a) > 0)
+    println("hii");println("ceo")
+   println("type conversions")
+   var t: Int = 34
+   var g:Float = 45.67f
+   var f:Long = t.toLong()
+   println(t);println(g);println(f)
+   //var name:String = readln().toString()
+  // var name1: String? = readLine()?.toString()
+   println("LOOPS IN KOTLIN")
+   println("FOR LOOP")
+   for(i in 1..5){
+      for(j in i..5){
+         print(" * ")
+      }
+      println()
+   }
+   for(i in 1..5){
+      for(j in 1..i-1){
+         print(" * ")
+      }
+      println()
+   }
+    var i: Int = 1
+    while(i<=10){
+        println(i)
+        i++
+    }
+    var names = arrayOf("HARSHA","VARDHAN","PANDRANGI","CEO","CEO HARSHA")
+    var j:Int = 0
+    while(j<names.size){
+        println(names[j])
+        j++
+    }
+    // do while
+    //print("ENTER A NUMBER TO FIND FACTORIAL : ")
+   // var number:Int = readln().toInt()
+   // var fact: Int = 1
+  //  do{
+   /*     fact = fact*number + fact
+        number--
+    }while(number>0)
+    print("FACTORIAL OF THE NUMBER IS : $fact") */
+    // for loop
+    for(t in 0 until 5)
+        println(t)
+    for(k in 5 downTo 1)
+        println(k)
+    for(z in 1..5 step 1)
+        println(z)
+    print("ENTER A DAY : ")
+    var day: String = readLine().toString()
+    when(day){
+        "monday" -> print("WELCOME")
+        "tuesday" -> print("HII")
+        else -> print("BYEE")
+    }
+    // variables, identifiers, data types, input and output statements, if, else, else if ladder, while, do while, for,when
+    print("ENTER THE NUMBER OF MONTH TO DECIDE SEASON : ")
+    var number: Int = readln()!!.toInt()
+    when(number){
+        in 1..3 -> print("SUMMER SEASON")
+        !in 1..3 ->print("NOOO")
+    }
+}
